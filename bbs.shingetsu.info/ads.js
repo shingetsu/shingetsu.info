@@ -1,5 +1,9 @@
 (function () {
     var asins = [
+        ["B0HLT1RC67", "「世界最強の魔女、始めました」 Blu-ray BOX"],
+        ["B0HLZ3KZSR", "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい 1 [Blu-ray]"],
+        ["B0HKYZ2DXD", "「追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。」Blu-ray"],
+        ["B0HJ4N5TYH", "パリに咲くエトワール（特装限定版） [Blu-ray]"],
         ["B0HJ78LJJN", "「鉄鍋のジャン!」BD-BOX"],
         ["B0HHMJFYPQ", "攻殻機動隊 THE GHOST IN THE SHELL　Blu-ray BOX"],
         ["B0HJ17JYT5", "天幕のジャードゥーガル Blu-ray BOX"],
